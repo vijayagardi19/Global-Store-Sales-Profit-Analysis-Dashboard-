@@ -1,0 +1,18 @@
+
+
+
+
+1.You can see which category generates highest revenue.
+      -Usually Technology gives highest sales.
+2.Sales high ≠ Profit high.
+   Some categories may have good sales but low profit.
+3.which sates genrate highest profit
+4.Understand which customer segment drives revenue
+5.This scatter chart shows the relationship between Discount and Profit for the selected Category
+    The X-axis shows the Discount given.
+    The Y-axis shows the Profit earned.
+    The Size of the bubble represents Sales.
+6.Larger bubbles → Higher Sales
+   This map visual shows state-wise sales performance. The bubble size represents total sales, and the color    represents profit. It helps the business identify which states are generating high revenue
+
+
